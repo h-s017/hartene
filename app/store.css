@@ -134,3 +134,6 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 :root{--hartene-on-color:#303A34}
 .hero-copy,.hero-copy .eyebrow,.hero-copy .lead,.moment-card,.scent-card,.story,.story .eyebrow,.story>p{color:var(--hartene-on-color)}
 .hero-copy .cta:hover{color:var(--hartene-on-color)}
+
+/* Chalk-white hero typography, requested HARTENE brand treatment */
+.hero-copy .eyebrow,.hero-copy h1,.hero-copy .lead{color:var(--hartene-chalk)}
