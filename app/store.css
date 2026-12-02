@@ -137,3 +137,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 
 /* Chalk-white hero typography, requested HARTENE brand treatment */
 .hero-copy .eyebrow,.hero-copy h1,.hero-copy .lead{color:var(--hartene-chalk)}
+
+/* HARTENE — chalk-white canvas, celadon accents */
+body{background:var(--hartene-chalk)}
+.nav{background:rgba(234,233,228,.97)}
+.hero-copy{background:var(--hartene-chalk)}
+.hero-art{background:linear-gradient(145deg,var(--hartene-paper),var(--hartene-chalk) 72%,var(--hartene-mist))}
+.story{background:var(--hartene-chalk)}
+.hero-actions .cta{border-color:var(--hartene-celadon)}
