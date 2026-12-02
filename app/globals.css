@@ -10,7 +10,7 @@
   --hartene-paper: #F7F7F3;
   --hartene-muted: #565F59;
   --hartene-line: #B8C0B9;
-  --background: var(--hartene-paper);
+  --background: var(--hartene-chalk);
   --foreground: var(--hartene-mineral);
 }
 
