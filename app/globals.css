@@ -141,3 +141,5 @@ main > footer {
     text-align: left;
   }
 }
+
+.site-footer__brand img{width:42px;height:auto;margin-bottom:5px}.site-footer__brand>span{color:#0b2450}
