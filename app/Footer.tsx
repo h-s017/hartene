@@ -9,10 +9,10 @@ export default function Footer(){
   return <footer className="site-footer">
     <div className="site-footer__left">
       <div className="site-footer__brand">
-        <span>HINENI <strong>此域 選物</strong></span>
+        <span>HARTENE</span>
         <i>SCENT &amp; LIVING OBJECTS</i>
       </div>
-      <p>© 2026 HINENI</p>
+      <p>© 2026 HARTENE</p>
     </div>
 
     <nav className="site-footer__social" aria-label="社群與聯絡方式">
