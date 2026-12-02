@@ -80,3 +80,18 @@ main section[id]{scroll-margin-top:110px}
 @media(max-width:1000px){.nav nav{gap:12px}.nav nav a{font-size:11px}.hero-art{min-height:420px}.moment-card,.scent-card{padding:17px;min-height:205px}}
 @media(max-width:800px){main section[id]{scroll-margin-top:80px}.nav{height:70px}.nav .brand-name{font-size:24px}.hero{grid-template-columns:1fr;padding:16px 16px 26px}.hero-copy{padding:36px 24px}.hero-art{min-height:350px}.quick-links{margin:0 16px;grid-template-columns:repeat(2,1fr)}.quick-links a:nth-child(3){border-left:0}.quick-links a:nth-child(n+3){border-top:1px solid var(--line)}.editorial-section,.shop{padding:56px 16px 10px}.moment-grid,.scent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}.section-head h2{font-size:27px}.product-image .object small{font-size:6px}.buy{flex-wrap:wrap}.buy button{width:100%}.nav .brand .brand-name{font-size:23px}}
 @media(max-width:400px){.nav .brand .brand-name{font-size:19px}.hero h1{font-size:38px}.hero-art{min-height:295px}.moment-card,.scent-card{padding:14px;min-height:200px}.moment-card strong,.scent-card strong{font-size:20px}.catalog-tools label{width:100%}.catalog-tools input{min-width:0;flex:1}}
+
+/* HARTENE identity: heart-red and deep navy from supplied logo */
+:root{--hartene-red:#d31120;--hartene-navy:#0b2450}
+.nav .brand-lockup{display:flex;flex-direction:row;align-items:center;gap:10px;flex-shrink:0}
+.nav .brand-lockup>img{display:block;width:45px;height:auto;flex-shrink:0}
+.nav .brand .brand-wordmark{display:flex;flex-direction:column;margin:0}
+.nav .brand .brand-name{color:var(--hartene-navy);font-size:25px}
+.store-note{background:var(--hartene-navy)}
+.hero-actions .cta:hover,.quick-links a:hover,.nav nav a:hover{color:var(--hartene-red)}
+.filters button.active,.buy button:hover,.checkout{background:var(--hartene-navy)}
+.story-mark{display:block;width:138px;height:auto;margin-bottom:20px;background:#fff;padding:10px}
+.story{background:#efede8;color:var(--hartene-navy)}.story .eyebrow,.story>p{color:#51546a}
+.bottle-mark{display:block;margin:0 auto 9px;width:38px;height:auto}
+@media(max-width:800px){.nav .brand-lockup>img{width:33px}.nav .brand .brand-name{font-size:21px}.nav .brand-lockup{gap:6px}}
+@media(max-width:400px){.nav .brand-lockup>img{width:28px}.nav .brand .brand-name{font-size:17px}.nav .brand i{font-size:6px}}
