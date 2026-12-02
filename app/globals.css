@@ -1,8 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --hartene-celadon: #A2ADA0;
+  --hartene-chalk: #EAE9E4;
+  --hartene-mist: #C5CCC9;
+  --hartene-clay: #B5A49E;
+  --hartene-mineral: #424B47;
+  --hartene-paper: #F7F7F3;
+  --hartene-muted: #565F59;
+  --hartene-line: #B8C0B9;
+  --background: var(--hartene-paper);
+  --foreground: var(--hartene-mineral);
 }
 
 @theme inline {
@@ -12,12 +21,6 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
   background: var(--background);
@@ -35,9 +38,9 @@ main > footer {
   align-items: end;
   gap: 32px;
   padding: 34px 48px;
-  border-top: 1px solid rgba(23, 23, 23, 0.18);
-  background: #fff;
-  color: #171717;
+  border-top: 1px solid var(--hartene-line);
+  background: var(--hartene-chalk);
+  color: var(--hartene-mineral);
 }
 
 .site-footer p {
@@ -142,4 +145,4 @@ main > footer {
   }
 }
 
-.site-footer__brand img{width:42px;height:auto;margin-bottom:5px}.site-footer__brand>span{color:#0b2450}
+.site-footer__brand img{width:42px;height:auto;margin-bottom:5px}.site-footer__brand>span{color:var(--hartene-mineral)}
