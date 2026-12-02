@@ -9,7 +9,7 @@ export default function Footer(){
   return <footer className="site-footer">
     <div className="site-footer__left">
       <div className="site-footer__brand">
-        <span>HARTENE</span>
+        <img src="/brand/hartene-mark.svg" alt="" width="42" height="34"/><span>HARTENE</span>
         <i>SCENT &amp; LIVING OBJECTS</i>
       </div>
       <p>© 2026 HARTENE</p>
