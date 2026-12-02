@@ -129,3 +129,8 @@ body{background:var(--hartene-paper);color:var(--ink)}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--hartene-mineral);outline-offset:3px}
 .checkout:disabled{cursor:not-allowed}
 @media(max-width:480px){.hero h1{font-size:38px}}
+
+/* Accessible dark ink on mid-tone mineral surfaces */
+:root{--hartene-on-color:#303A34}
+.hero-copy,.hero-copy .eyebrow,.hero-copy .lead,.moment-card,.scent-card,.story,.story .eyebrow,.story>p{color:var(--hartene-on-color)}
+.hero-copy .cta:hover{color:var(--hartene-on-color)}
