@@ -81,17 +81,51 @@ main section[id]{scroll-margin-top:110px}
 @media(max-width:800px){main section[id]{scroll-margin-top:80px}.nav{height:70px}.nav .brand-name{font-size:24px}.hero{grid-template-columns:1fr;padding:16px 16px 26px}.hero-copy{padding:36px 24px}.hero-art{min-height:350px}.quick-links{margin:0 16px;grid-template-columns:repeat(2,1fr)}.quick-links a:nth-child(3){border-left:0}.quick-links a:nth-child(n+3){border-top:1px solid var(--line)}.editorial-section,.shop{padding:56px 16px 10px}.moment-grid,.scent-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}.section-head h2{font-size:27px}.product-image .object small{font-size:6px}.buy{flex-wrap:wrap}.buy button{width:100%}.nav .brand .brand-name{font-size:23px}}
 @media(max-width:400px){.nav .brand .brand-name{font-size:19px}.hero h1{font-size:38px}.hero-art{min-height:295px}.moment-card,.scent-card{padding:14px;min-height:200px}.moment-card strong,.scent-card strong{font-size:20px}.catalog-tools label{width:100%}.catalog-tools input{min-width:0;flex:1}}
 
-/* HARTENE identity: heart-red and deep navy from supplied logo */
-:root{--hartene-red:#d31120;--hartene-navy:#0b2450}
+/* HARTENE identity — The Art of Allowing */
 .nav .brand-lockup{display:flex;flex-direction:row;align-items:center;gap:10px;flex-shrink:0}
 .nav .brand-lockup>img{display:block;width:45px;height:auto;flex-shrink:0}
 .nav .brand .brand-wordmark{display:flex;flex-direction:column;margin:0}
-.nav .brand .brand-name{color:var(--hartene-navy);font-size:25px}
-.store-note{background:var(--hartene-navy)}
-.hero-actions .cta:hover,.quick-links a:hover,.nav nav a:hover{color:var(--hartene-red)}
-.filters button.active,.buy button:hover,.checkout{background:var(--hartene-navy)}
+.nav .brand .brand-name{color:var(--hartene-mineral);font-size:25px}
+.store-note{background:var(--hartene-mineral)}
+.hero-actions .cta:hover,.quick-links a:hover,.nav nav a:hover{color:var(--hartene-mineral)}
+.filters button.active,.buy button:hover,.checkout{background:var(--hartene-mineral)}
 .story-mark{display:block;width:138px;height:auto;margin-bottom:20px;background:#fff;padding:10px}
-.story{background:#efede8;color:var(--hartene-navy)}.story .eyebrow,.story>p{color:#51546a}
+.story{background:#efede8;color:var(--hartene-mineral)}.story .eyebrow,.story>p{color:#51546a}
 .bottle-mark{display:block;margin:0 auto 9px;width:38px;height:auto}
 @media(max-width:800px){.nav .brand-lockup>img{width:33px}.nav .brand .brand-name{font-size:21px}.nav .brand-lockup{gap:6px}}
 @media(max-width:400px){.nav .brand-lockup>img{width:28px}.nav .brand .brand-name{font-size:17px}.nav .brand i{font-size:6px}}
+
+/* Mineral palette — semantic tokens defined in globals.css */
+:root{--ink:var(--hartene-mineral);--muted:var(--hartene-muted);--line:var(--hartene-line)}
+body{background:var(--hartene-paper);color:var(--ink)}
+.nav{background:rgba(247,247,243,.97)}
+.store-note{background:var(--hartene-mineral);color:var(--hartene-paper)}
+.hero-copy{background:var(--hartene-celadon);color:var(--hartene-mineral)}
+.hero h1{font-size:clamp(38px,4.3vw,70px);letter-spacing:.07em}
+.hero-copy .eyebrow,.hero-copy .lead{color:var(--hartene-mineral)}
+.hero-art{background:linear-gradient(145deg,var(--hartene-mist),var(--hartene-chalk) 70%,var(--hartene-celadon))}
+.arch{border-color:rgba(255,255,255,.65);box-shadow:inset 0 0 75px rgba(255,255,255,.25)}
+.bottle{background:rgba(234,233,228,.7)}.bottle:before{background:var(--hartene-mineral)}
+.candle{background:var(--hartene-chalk)}.candle span{border-color:var(--hartene-celadon)}
+.sage{background:var(--hartene-celadon)}
+.sand{background:var(--hartene-clay)}
+.ink{background:var(--hartene-mist)}
+.paper{background:var(--hartene-chalk)}
+.chalk{background:#F0F0EB}
+.brass{background:#C8C6B9}
+.moment-card,.scent-card{color:var(--hartene-mineral)}
+.brand-original{background:linear-gradient(145deg,var(--hartene-mist),var(--hartene-chalk))}
+.brand-huamou{background:linear-gradient(145deg,var(--hartene-celadon),var(--hartene-chalk))}
+.brand-visual,.brand-visual img{background:var(--hartene-chalk)}
+.ink .object,.brass .object{background:var(--hartene-mineral);color:var(--hartene-paper)}
+.story{background:var(--hartene-celadon);color:var(--hartene-mineral)}
+.story .eyebrow,.story>p{color:var(--hartene-mineral)}
+.story-mark{background:transparent}
+.overlay,.modal-bg{background:rgba(66,75,71,.48)}
+.overlay aside,.modal{background:var(--hartene-paper)}
+.member-notice,.account-card{background:var(--hartene-chalk)}
+.filters button.active,.checkout,.buy button:hover{background:var(--hartene-mineral);color:var(--hartene-paper)}
+.hero-actions .cta:hover,.quick-links a:hover,.nav nav a:hover{text-decoration:underline;text-underline-offset:4px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--hartene-mineral);outline-offset:3px}
+.checkout:disabled{cursor:not-allowed}
+@media(max-width:480px){.hero h1{font-size:38px}}
